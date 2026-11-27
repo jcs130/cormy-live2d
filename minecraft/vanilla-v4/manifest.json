@@ -1,13 +1,14 @@
 {
   "character": "CorMy / 可米",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "skin": {
     "file": "cormy-slim-64x64.png",
     "edition": "java",
     "model": "slim",
     "width": 64,
     "height": 64,
-    "mineSkin": "https://mineskin.org/5e21b12562c84f93b4b5c788edc9ecb3"
+    "mineSkin": "https://mineskin.org/fda289ad379845e986fa16b2981d678a",
+    "textureUrl": "https://textures.minecraft.net/texture/890df973ac4762bd6305b17ef272c5b2052c370baa141415506b2bfb52182242"
   },
   "customPreview": {
     "file": "cormy-slouch-socks-3d.glb",
@@ -16,23 +17,26 @@
   "files": [
     {
       "file": "cormy-slim-64x64.png",
-      "bytes": 3685,
-      "sha256": "42a236090f4e768fe3c1fca92b17c530f4d143201fd5e159089e2a1f630bb986"
+      "bytes": 3674,
+      "sha256": "c0f990f653bb82439540647091673c8e86b07e310f6fa092afcf915e4eaeeeff"
     },
     {
       "file": "cormy-slouch-socks-3d.glb",
-      "bytes": 496052,
-      "sha256": "523e1dc0b25c95e140cc4646fcecc3699d465baeb7c2ea6a25e7d4ff21c3e4fa"
+      "bytes": 494204,
+      "sha256": "deef0a8dd00a89bd232a7239a419ac511134fc1f91ced88f9abcaa26fe006fb0"
     },
     {
       "file": "preview.png",
-      "bytes": 137850,
-      "sha256": "cb103b2c86ff4b637f7eb9f07b91d4ff509d9ca979bda5ed2d17ee1aee0f185f"
+      "bytes": 131074,
+      "sha256": "6daee4e74e7746109084e0a29c9a56874ee1c9366358577dc27ac2f51edb4fcf"
     },
     {
       "file": "README.md",
-      "bytes": 772,
-      "sha256": "8aace2128420b1e28bab17477b60614b97013107b4809335a61dcfde7c7c1e7c"
+      "bytes": 965,
+      "sha256": "b976a6f600c6a3fda0c8bcc9b3bde5e7b6f0a20bf75dd08a89095a9f3857b338"
     }
+  ],
+  "changes": [
+    "头顶正中的白色外层凸起修平"
   ]
 }
