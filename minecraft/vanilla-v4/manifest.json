@@ -1,0 +1,38 @@
+{
+  "character": "CorMy / 可米",
+  "version": "4.0.0",
+  "skin": {
+    "file": "cormy-slim-64x64.png",
+    "edition": "java",
+    "model": "slim",
+    "width": 64,
+    "height": 64,
+    "mineSkin": "https://mineskin.org/5e21b12562c84f93b4b5c788edc9ecb3"
+  },
+  "customPreview": {
+    "file": "cormy-slouch-socks-3d.glb",
+    "legWidthPixels": 2.4
+  },
+  "files": [
+    {
+      "file": "cormy-slim-64x64.png",
+      "bytes": 3685,
+      "sha256": "42a236090f4e768fe3c1fca92b17c530f4d143201fd5e159089e2a1f630bb986"
+    },
+    {
+      "file": "cormy-slouch-socks-3d.glb",
+      "bytes": 496052,
+      "sha256": "523e1dc0b25c95e140cc4646fcecc3699d465baeb7c2ea6a25e7d4ff21c3e4fa"
+    },
+    {
+      "file": "preview.png",
+      "bytes": 137850,
+      "sha256": "cb103b2c86ff4b637f7eb9f07b91d4ff509d9ca979bda5ed2d17ee1aee0f185f"
+    },
+    {
+      "file": "README.md",
+      "bytes": 772,
+      "sha256": "8aace2128420b1e28bab17477b60614b97013107b4809335a61dcfde7c7c1e7c"
+    }
+  ]
+}
