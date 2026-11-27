@@ -26,7 +26,7 @@
 
 ## Minecraft 普通皮肤
 
-[奶白堆堆袜版 v4.0.1 完整包](minecraft/vanilla-v4/Cormy-Minecraft-Skin-v4.zip)包含原版 Slim 皮肤、细手臂细腿的 3D 小样和预览。游戏内可导入 [64×64 Slim PNG](minecraft/vanilla-v4/cormy-slim-64x64.png)，也可以从 [MineSkin 公开条目](https://mineskin.org/fda289ad379845e986fa16b2981d678a)取得签名材质。[查看定稿预览与说明](minecraft/vanilla-v4/README.md)。
+[奶白堆堆袜版 v4.0.2 完整包](minecraft/vanilla-v4/Cormy-Minecraft-Skin-v4.zip)包含原版 Slim 皮肤、细手臂细腿的 3D 小样和预览。游戏内可导入 [64×64 Slim PNG](minecraft/vanilla-v4/cormy-slim-64x64.png)，也可以从 [MineSkin 公开条目](https://mineskin.org/68a01899072043aba3f1580f67963702)取得签名材质。[查看定稿预览与说明](minecraft/vanilla-v4/README.md)。
 
 [普通皮肤 v3 完整包](minecraft/vanilla-v3/Cormy-Vanilla-Skins-v3.zip) 包含两种原生 64×64 PNG、实际三维预览与可重建源文件。推荐 [Slim 细手臂](minecraft/vanilla-v3/cormy-slim-64x64.png)，也提供 [Classic 普通手臂](minecraft/vanilla-v3/cormy-classic-64x64.png)。上传时选择对应手臂类型，并开启皮肤第二层。
 
